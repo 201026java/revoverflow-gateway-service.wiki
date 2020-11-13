@@ -8,4 +8,4 @@ Finally, the gateway is also included with a default circuit breaker, which will
 ## Setup
 The gateway is intended to be used with Spring Cloud Consul, and will automatically connect upon running.  Therefore an image of consul needs to be active for the microservice to operate properly. Similarly, each service needs to have Consul added as a dependency in their pom.xml for them to be registered with Consul(excluding the gateway - it is already there). Click [here](https://www.consul.io/) to learn more about Consul, and how to set up the discovery service.
 
-Once Consul is active, simply run the service.  The default port is on 8080.
+Once Consul is active, simply run the service.  The port for communication is on 8080.
